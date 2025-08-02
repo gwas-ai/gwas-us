@@ -1,1 +1,1 @@
-# gwas-us
+# Home of the Yank
